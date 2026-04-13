@@ -1,0 +1,40 @@
+{
+  "informationalFindings": [
+    {
+      "file": "extractors/adzuna/src/run.ts",
+      "pattern": "child_process_import"
+    },
+    {
+      "file": "extractors/gradcracker/src/run.ts",
+      "pattern": "child_process_import"
+    },
+    {
+      "file": "extractors/hiringcafe/src/country-map.ts",
+      "pattern": "obfuscated_charcode"
+    },
+    {
+      "file": "extractors/hiringcafe/src/run.ts",
+      "pattern": "child_process_import"
+    },
+    {
+      "file": "extractors/jobspy/src/run.ts",
+      "pattern": "child_process_import"
+    },
+    {
+      "file": "extractors/ukvisajobs/src/run.ts",
+      "pattern": "child_process_import"
+    }
+  ],
+  "lockfileInstallScriptPackages": [
+    "node_modules/better-sqlite3",
+    "node_modules/core-js",
+    "node_modules/core-js-pure",
+    "node_modules/esbuild",
+    "node_modules/fsevents",
+    "node_modules/playwright/node_modules/fsevents",
+    "orchestrator/node_modules/@esbuild-kit/core-utils/node_modules/esbuild",
+    "orchestrator/node_modules/better-sqlite3",
+    "orchestrator/node_modules/esbuild",
+    "orchestrator/node_modules/vite/node_modules/esbuild"
+  ]
+}
